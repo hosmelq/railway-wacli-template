@@ -1,4 +1,4 @@
-FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS download
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS download
 
 ARG WACLI_SHA256=cda688e7381c047c7cb2d4ad1dcedb8f52c91ad3086ea8a5f3a7a2ba77f01e1d
 ARG WACLI_VERSION=v0.28.0
@@ -10,7 +10,7 @@ RUN apt-get update \
     && mkdir /out \
     && tar -xzf /tmp/wacli.tar.gz -C /out ./wacli ./LICENSE
 
-FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 LABEL org.opencontainers.image.description="Prebuilt wacli with persistent WhatsApp sessions for Railway" \
       org.opencontainers.image.source="https://github.com/hosmelq/railway-wacli-template"
