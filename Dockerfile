@@ -1,7 +1,7 @@
 FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS download
 
-ARG WACLI_SHA256=cda688e7381c047c7cb2d4ad1dcedb8f52c91ad3086ea8a5f3a7a2ba77f01e1d
-ARG WACLI_VERSION=v0.28.0
+ARG WACLI_SHA256=ed26391b6f7629e953e608c9243eff142f86c3fce0c2c5533afb673637cb60f3
+ARG WACLI_VERSION=v0.30.2
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl \
